@@ -1,0 +1,55 @@
+Key Functional Requirements of your project
+
+Project Name: OnlineBookstore
+Project Features:
+User side/Client side:
+Browse books by category
+
+Search for books
+View book details
+Add to cart
+place order
+
+Admin Side:
+Manage books(CRUD)
+Views orders
+view sales analytics(total sales,revenue,top-selling books)
+
+
+------------------------------------------------------------------------------------------
+Step 1: create Django project and app
+
+Create Project cmd:django-admin startproject OnlineBookStore
+change the directory: cd OnlineBookStore
+Create Project App:python manage.py startapp bookstore
+Note:Add bookstore to INSTALLED_APPS in settings.py
+
+Step 2:Set up Models(models.py)
+
+Run migrations:
+python manage.py migarte
+model.py:=> I have to create my model
+python manage.py makemigrations
+python manage.py migarte
+outcome:check your SQLite 
+
+Step 3:
+Create Views(views.py)
+create new folder in side the onlinebookstore 
+Open settings.py and import os and edit the TEMPLATES -'DIRS': [os.path.join(BASE_DIR,'templates')],
+
+inside templates folder create html files
+-analytics.html
+-base.html
+-book_detail.html
+-cart.html
+-index.html
+
+step 4:
+creare new folder static inside the onlinebookstore
+in that static creare styles.css
+
+step5:
+provide
+
+
